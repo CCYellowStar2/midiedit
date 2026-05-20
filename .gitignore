@@ -1,0 +1,10 @@
+__pycache__/
+.atomcode/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.env.*
+.DS_Store
+*.mid.backup

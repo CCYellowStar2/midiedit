@@ -1,0 +1,15 @@
+[project]
+name = "midieditor"
+version = "0.1.0"
+description = "A Python MIDI editor scaffold for loading and editing MIDI files."
+requires-python = ">=3.11"
+readme = "README.md"
+license = {text = "MIT"}
+dependencies = [
+    "mido>=1.3.0",
+    "python-rtmidi>=1.4.0",
+]
+
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
